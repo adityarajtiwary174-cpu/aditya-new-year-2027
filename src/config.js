@@ -83,7 +83,7 @@ export const CONFIG = {
       },
       {
         photo: '/photos/2.jpg',
-        title: 'Tumhari ye dono cute si aankh👁️😍',
+        title: 'Tumhari ye dono cute si aankhe👁️😍',
         caption:
           'Aaye haaye! Aapki ye dono nasili aankhe kahi mujjhe mar na dale🤭, waise ye photo tumne mujhhe khud bheja tha💛',
       },
@@ -107,7 +107,7 @@ export const CONFIG = {
       },
       {
         photo: '/photos/6.jpg',
-        title: 'Ye Snap wala photo tum bahut cute lag rhe ho😘',
+        title: 'Ye Snap wala photo me bhi tum bahut cute lag rhe ho meri jaan😘',
         caption:
           '2026 ki in sabhi sunehri yaadon ko dil mein samet kar, ab chalo milkar 2027 ko aur bhi zyada magical banate hain 👑💛',
       },
